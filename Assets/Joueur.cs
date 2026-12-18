@@ -49,8 +49,9 @@ public class Joueur : MonoBehaviour
             Valeur valeur = other.GetComponent<Valeur>();
             int gain = 1;
 
-            if(valeur != null){
-                gain = valeur + points
+            if(valeur != null)
+            {
+                gain = valeur.points;
             }
             points = points + gain;
             Debug.Log("Points: " + points);
