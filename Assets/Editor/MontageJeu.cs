@@ -528,7 +528,7 @@ public static class MontageJeu
         Debug.Log("[MontageJeu] Captures dans " + dossier);
     }
 
-    static void Photo(Camera camera, string chemin)
+    public static void Photo(Camera camera, string chemin)
     {
         RenderTexture rt = new RenderTexture(1280, 720, 24);
         camera.targetTexture = rt;
